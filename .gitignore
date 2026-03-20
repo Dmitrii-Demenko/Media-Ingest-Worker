@@ -1,0 +1,21 @@
+# Секреты
+.env
+sa-uploader.json
+*.json.bak
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+
+# Временные файлы
+/tmp/
+*.mp4
+*.webm
+*.mkv
+
+# IDE
+.idea/
+.vscode/
+*.swp
